@@ -56,4 +56,4 @@ O resumo dos dados sintéticos fica em `results/synthetic_summary.md`.
 
 ## O que aprendi
 
-<!-- Escreva 2 ou 3 frases com as suas palavras. -->
+Aprendi que uma exportação de pesquisa precisa ser tratada antes de virar resultado: remover testes, duplicados e respostas vazias muda a leitura final. Também aprendi a olhar o mesmo dado de mais de um jeito, com o critério oficial, com um corte alternativo e com o peso de cada grupo, e a explicar por que cada leitura existe. Transformar isso em um gráfico simples foi o que tornou o resultado fácil de comunicar.

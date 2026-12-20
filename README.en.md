@@ -55,4 +55,4 @@ The synthetic summary is written to `results/synthetic_summary.md`.
 
 ## What I learned
 
-<!-- Write 2–3 sentences in your own words. -->
+I learned that a survey export has to be treated before it becomes a result: removing tests, duplicates and empty answers changes the final reading. I also learned to look at the same data in more than one way, with the official criterion, an alternative cut-off and weighting by group size, and to explain why each reading exists. Turning it into a simple chart is what made the result easy to communicate.
