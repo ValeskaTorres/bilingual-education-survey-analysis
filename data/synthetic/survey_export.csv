@@ -1,0 +1,72 @@
+submission_id,respondent_id,respondent_type,units,students,monthly_fee_2027,knows_cac,cac_brl,marketing_share,teacher_contract,requires_certification,english_share_infantil,english_share_fund1,english_share_fund2,english_share_medio
+SUB035,RESP035,school,1.0,439.0,1700.0,True,2110.0,6% a 10%,CLT,True,0.68,0.75,0.8,0.56
+SUB038,RESP038,school,1.0,810.0,5200.0,True,2110.0,até 5%,CLT,False,0.95,0.59,0.64,0.74
+SUB039,RESP039,school,1.0,646.0,,False,,,CLT,False,0.17,0.3,0.37,0.14
+SUB028,RESP028,school,1.0,651.0,5500.0,False,,6% a 10%,CLT,True,0.82,0.76,0.86,0.73
+SUB047,RESP047,school,1.0,782.0,,False,,,CLT,True,0.06,0.36,0.5,0.35
+SUB020,RESP020,school,1.0,819.0,6300.0,True,1970.0,mais de 10%,CLT,False,0.49,0.26,0.39,0.27
+SUB001,RESP001,group,6.0,5208.0,7000.0,True,380.0,mais de 10%,CLT,False,0.87,0.73,0.69,0.54
+SUB013,RESP013,school,1.0,673.0,1600.0,True,630.0,6% a 10%,CLT,False,0.86,0.47,0.77,0.51
+SUB045,RESP045,school,1.0,404.0,4700.0,True,360.0,mais de 10%,CLT,True,0.76,0.6,0.73,0.73
+DUP08,RESP009,school,1.0,525.0,4000.0,False,,mais de 10%,CLT,True,0.18,0.38,0.33,0.25
+SUB011,RESP011,school,1.0,679.0,8200.0,False,,até 5%,CLT,True,0.89,0.8,0.68,0.71
+SUB033,RESP033,group,9.0,3249.0,11000.0,False,,até 5%,CLT,True,0.79,0.54,0.45,0.75
+SUB006,RESP006,school,1.0,293.0,5300.0,False,,6% a 10%,CLT,False,1.0,0.59,0.77,0.78
+DUP09,RESP018,group,6.0,3888.0,,True,,,CLT,True,0.87,0.38,0.71,0.54
+SUB024,RESP024,group,10.0,2960.0,,False,,,CLT,True,0.88,0.7,0.51,0.58
+EMP3,,,,,,,,,,,,,,
+SUB031,RESP031,group,9.0,7074.0,,True,,,CLT,False,0.91,0.61,0.51,0.57
+DUP01,RESP016,school,1.0,294.0,,True,,,CLT,False,0.3,0.15,0.13,0.37
+SUB041,RESP041,school,1.0,544.0,3600.0,False,,mais de 10%,CLT,False,0.94,0.47,0.55,0.41
+DUP14,RESP032,school,1.0,760.0,,False,,,CLT,True,0.79,0.71,0.58,0.84
+SUB040,RESP040,school,1.0,591.0,,False,,,CLT,False,0.18,0.32,0.21,0.53
+TST2,TESTE,school,,,,,,,,,,,,
+SUB014,RESP014,group,2.0,1668.0,6100.0,False,,até 5%,CLT,True,0.9,0.36,0.43,0.58
+SUB004,RESP004,school,1.0,584.0,7900.0,True,2960.0,até 5%,CLT,True,0.41,0.11,0.5,0.19
+TST3,TESTE,school,,,,,,,,,,,,
+SUB025,RESP025,school,1.0,751.0,6000.0,False,,até 5%,CLT,True,0.24,0.23,0.32,0.31
+DUP05,RESP033,group,9.0,3249.0,11000.0,False,,até 5%,CLT,True,0.79,0.54,0.45,0.75
+SUB026,RESP026,school,1.0,521.0,,True,,,CLT,False,0.34,0.08,0.4,0.37
+SUB042,RESP042,group,10.0,7260.0,,False,,,CLT,True,0.85,0.76,0.86,0.54
+DUP13,RESP002,school,1.0,315.0,3000.0,True,260.0,6% a 10%,CLT,False,0.21,0.4,0.36,0.37
+SUB016,RESP016,school,1.0,294.0,,True,,,CLT,False,0.3,0.15,0.13,0.37
+EMP5,,,,,,,,,,,,,,
+SUB043,RESP043,group,4.0,1784.0,,True,,,CLT,True,0.82,0.71,0.59,0.43
+SUB002,RESP002,school,1.0,315.0,3000.0,True,260.0,6% a 10%,CLT,False,0.21,0.4,0.36,0.37
+DUP10,RESP002,school,1.0,315.0,3000.0,True,260.0,6% a 10%,CLT,False,0.21,0.4,0.36,0.37
+DUP03,RESP048,group,15.0,4530.0,8700.0,True,530.0,6% a 10%,CLT,True,0.36,0.1,0.28,0.42
+SUB015,RESP015,group,17.0,9724.0,1900.0,False,,mais de 10%,CLT,True,0.75,0.5,0.82,0.46
+SUB032,RESP032,school,1.0,760.0,,False,,,CLT,True,0.79,0.71,0.58,0.84
+DUP07,RESP036,group,5.0,2735.0,4500.0,True,2430.0,6% a 10%,CLT,True,0.9,0.5,0.56,0.65
+SUB003,RESP003,group,13.0,5057.0,7300.0,False,,mais de 10%,CLT,True,0.88,0.58,0.68,0.42
+SUB046,RESP046,group,17.0,9197.0,5800.0,True,1950.0,até 5%,CLT,False,0.37,0.27,0.11,0.2
+EMP4,,,,,,,,,,,,,,
+SUB021,RESP021,school,1.0,759.0,10500.0,True,2690.0,6% a 10%,CLT,False,0.85,0.77,0.84,0.84
+SUB037,RESP037,group,3.0,1329.0,,True,,,CLT,False,0.81,0.72,0.81,0.72
+SUB010,RESP010,school,1.0,373.0,1400.0,True,1020.0,6% a 10%,CLT,False,0.85,0.8,0.53,0.64
+SUB034,RESP034,group,10.0,6290.0,,True,,,CLT,False,0.88,0.62,0.48,0.7
+TST1,TESTE,school,,,,,,,,,,,,
+DUP04,RESP027,school,1.0,715.0,,False,,,CLT,False,0.31,0.14,0.33,0.27
+SUB017,RESP017,group,2.0,1266.0,8100.0,True,1390.0,até 5%,CLT,True,0.42,0.47,0.38,0.22
+SUB018,RESP018,group,6.0,3888.0,,True,,,CLT,True,0.87,0.38,0.71,0.54
+SUB030,RESP030,group,10.0,5500.0,1300.0,True,2320.0,6% a 10%,CLT,True,0.9,0.93,0.66,0.69
+SUB029,RESP029,school,1.0,854.0,,True,,,CLT,True,0.88,0.82,0.8,0.82
+SUB023,RESP023,school,1.0,324.0,6100.0,True,280.0,6% a 10%,CLT,False,0.85,0.5,0.91,0.54
+DUP02,RESP009,school,1.0,525.0,4000.0,False,,mais de 10%,CLT,True,0.18,0.38,0.33,0.25
+SUB027,RESP027,school,1.0,715.0,,False,,,CLT,False,0.31,0.14,0.33,0.27
+SUB007,RESP007,school,1.0,560.0,8000.0,False,,mais de 10%,CLT,True,0.77,0.57,0.88,0.57
+SUB036,RESP036,group,5.0,2735.0,4500.0,True,2430.0,6% a 10%,CLT,True,0.9,0.5,0.56,0.65
+EMP2,,,,,,,,,,,,,,
+SUB009,RESP009,school,1.0,525.0,4000.0,False,,mais de 10%,CLT,True,0.18,0.38,0.33,0.25
+SUB044,RESP044,school,1.0,876.0,,True,,,CLT,True,0.3,0.51,0.28,0.2
+SUB005,RESP005,group,11.0,7425.0,2500.0,False,,6% a 10%,CLT,True,1.0,0.86,0.5,0.4
+SUB012,RESP012,school,1.0,482.0,1800.0,True,1510.0,até 5%,CLT,True,0.99,0.93,0.61,0.72
+SUB019,RESP019,school,1.0,791.0,10100.0,False,,mais de 10%,CLT,True,0.9,0.58,0.73,0.85
+SUB022,RESP022,school,1.0,523.0,3700.0,False,,6% a 10%,CLT,True,0.77,0.82,0.8,0.56
+SUB048,RESP048,group,15.0,4530.0,8700.0,True,530.0,6% a 10%,CLT,True,0.36,0.1,0.28,0.42
+DUP06,RESP022,school,1.0,523.0,3700.0,False,,6% a 10%,CLT,True,0.77,0.82,0.8,0.56
+TST4,TESTE,school,,,,,,,,,,,,
+EMP1,,,,,,,,,,,,,,
+DUP12,RESP003,group,13.0,5057.0,7300.0,False,,mais de 10%,CLT,True,0.88,0.58,0.68,0.42
+DUP11,RESP011,school,1.0,679.0,8200.0,False,,até 5%,CLT,True,0.89,0.8,0.68,0.71
+SUB008,RESP008,school,1.0,628.0,,True,,,CLT,True,1.0,0.63,0.56,0.92

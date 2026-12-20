@@ -1,0 +1,7 @@
+# Never commit the real survey export: it contains respondents' contact data.
+data/raw/
+*.xlsx
+*.pdf
+.env
+__pycache__/
+.ipynb_checkpoints/
